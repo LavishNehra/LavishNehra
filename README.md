@@ -136,30 +136,6 @@ technologies and AI services.
 
 ---
 
-### 🧮 Calculator
-
-A responsive calculator application developed to practice
-JavaScript and frontend development.
-
-**Technologies:**
-- HTML
-- CSS
-- JavaScript
-
----
-
-### ✅ To-Do List
-
-A simple task management application built to practice frontend
-development and JavaScript.
-
-**Technologies:**
-- HTML
-- CSS
-- JavaScript
-
----
-
 ## 🐧 DevOps Practice
 
 Currently working on practical DevOps and Linux administration tasks:
@@ -216,18 +192,6 @@ Currently gaining hands-on experience with:
 ---
 
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
-</p>
-
----
-
 ## 🌱 My Current Goal
 
 > **To become a skilled DevOps Engineer by building strong practical
@@ -244,7 +208,7 @@ DevOps tasks to improve my technical skills.
   <a href="lavish-nehra-1a2788327">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:lavishnehra7@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
   </a>
 </p>
