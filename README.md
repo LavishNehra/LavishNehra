@@ -6,7 +6,7 @@
   <a href="https://github.com/LavishNehra/LavishNehra">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="www.linkedin.com/in/lavish-nehra-1a2788327">
+  <a href="lavish-nehra-1a2788327">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
@@ -241,7 +241,7 @@ DevOps tasks to improve my technical skills.
 ## 🤝 Let's Connect
 
 <p>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="lavish-nehra-1a2788327">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:YOUR_EMAIL">
