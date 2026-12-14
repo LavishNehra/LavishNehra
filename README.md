@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lavish Nehra
 
-### DevOps Engineer Intern | MCA Graduate | Full Stack Developer
+### DevOps Engineer 
 
 <p align="center">
   <a href="https://github.com/LavishNehra/LavishNehra">
